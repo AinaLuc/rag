@@ -1,5 +1,4 @@
 import os
-import rag
 from openai import OpenAI  # Import the OpenAI client
 import numpy as np
 from fastapi import FastAPI, File, UploadFile, Form

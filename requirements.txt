@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+langchain
+faiss-cpu
+numpy
+PyPDF2
+python-multipart
+python-dotenv

@@ -1,9 +1,9 @@
 fastapi
 uvicorn
 openai
-langchain
+langchain>=0.0.350,<0.2
 faiss-cpu
-numpy
+numpy<2
 PyPDF2
 python-multipart
 python-dotenv
